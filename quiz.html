@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizMaster | Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>QuizMaster</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="result.html">Results</a>
+    </nav>
+</header>
+
+<main class="quiz-container">
+    
+<div class="student-info">
+    <h3>Student Information</h3>
+
+    <label for="student-name">Student Name:</label>
+    <input type="text" id="student-name"
+           placeholder="Enter your name">
+
+    <label for="student-email">Email Address:</label>
+    <input type="email" id="student-email"
+           placeholder="Enter your email">
+</div>
+
+    <h2>General Knowledge Quiz</h2>
+    <p>Choose the correct answer for each question.</p>
+
+    <form action="result.html" method="get">
+
+        <div class="question">
+            <h3>1. What is the capital of India?</h3>
+            <label><input type="radio" name="q1" value="Delhi"> Delhi</label>
+            <label><input type="radio" name="q1" value="Mumbai"> Mumbai</label>
+            <label><input type="radio" name="q1" value="Kolkata"> Kolkata</label>
+            <label><input type="radio" name="q1" value="Chennai"> Chennai</label>
+        </div>
+
+        <div class="question">
+            <h3>2. Which language is used to create web pages?</h3>
+            <label><input type="radio" name="q2" value="HTML"> HTML</label>
+            <label><input type="radio" name="q2" value="Python"> Python</label>
+            <label><input type="radio" name="q2" value="C"> C</label>
+            <label><input type="radio" name="q2" value="Java"> Java</label>
+        </div>
+
+        <div class="question">
+            <h3>3. How many days are there in a week?</h3>
+            <label><input type="radio" name="q3" value="5"> 5</label>
+            <label><input type="radio" name="q3" value="6"> 6</label>
+            <label><input type="radio" name="q3" value="7"> 7</label>
+            <label><input type="radio" name="q3" value="8"> 8</label>
+        </div>
+
+        <div class="question">
+            <h3>4. Which planet is known as the Red Planet?</h3>
+            <label><input type="radio" name="q4" value="Earth"> Earth</label>
+            <label><input type="radio" name="q4" value="Mars"> Mars</label>
+            <label><input type="radio" name="q4" value="Venus"> Venus</label>
+            <label><input type="radio" name="q4" value="Jupiter"> Jupiter</label>
+        </div>
+
+        <div class="question">
+            <h3>5. What does CPU stand for?</h3>
+            <label><input type="radio" name="q5" value="Central Processing Unit"> Central Processing Unit</label>
+            <label><input type="radio" name="q5" value="Computer Personal Unit"> Computer Personal Unit</label>
+            <label><input type="radio" name="q5" value="Central Program Utility"> Central Program Utility</label>
+            <label><input type="radio" name="q5" value="Control Processing User"> Control Processing User</label>
+        </div>
+
+        <div class="question">
+            <h3>6. Which one is an input device?</h3>
+            <label><input type="radio" name="q6" value="Monitor"> Monitor</label>
+            <label><input type="radio" name="q6" value="Printer"> Printer</label>
+            <label><input type="radio" name="q6" value="Keyboard"> Keyboard</label>
+            <label><input type="radio" name="q6" value="Speaker"> Speaker</label>
+        </div>
+
+        <div class="question">
+            <h3>7. What is the full form of WWW?</h3>
+            <label><input type="radio" name="q7" value="World Wide Web"> World Wide Web</label>
+            <label><input type="radio" name="q7" value="World Web Window"> World Web Window</label>
+            <label><input type="radio" name="q7" value="Wide World Website"> Wide World Website</label>
+            <label><input type="radio" name="q7" value="Web World Wide"> Web World Wide</label>
+        </div>
+
+        <div class="question">
+            <h3>8. Which symbol is used for a comment in CSS?</h3>
+            <label><input type="radio" name="q8" value="//"> //</label>
+            <label><input type="radio" name="q8" value="/* */"> /* */</label>
+            <label><input type="radio" name="q8" value="#"> #</label>
+            <label><input type="radio" name="q8" value="&lt;!-- --&gt;"> &lt;!-- --&gt;</label>
+        </div>
+
+        <div class="question">
+            <h3>9. Which company developed Windows?</h3>
+            <label><input type="radio" name="q9" value="Google"> Google</label>
+            <label><input type="radio" name="q9" value="Apple"> Apple</label>
+            <label><input type="radio" name="q9" value="Microsoft"> Microsoft</label>
+            <label><input type="radio" name="q9" value="IBM"> IBM</label>
+        </div>
+
+        <div class="question">
+            <h3>10. Which of these is a web browser?</h3>
+            <label><input type="radio" name="q10" value="Google Chrome"> Google Chrome</label>
+            <label><input type="radio" name="q10" value="MS Word"> MS Word</label>
+            <label><input type="radio" name="q10" value="Excel"> Excel</label>
+            <label><input type="radio" name="q10" value="Paint"> Paint</label>
+        </div>
+
+        <button type="submit" class="btn">Submit Quiz</button>
+
+    </form>
+</main>
+
+<footer>
+    <p>© 2026 QuizMaster | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
